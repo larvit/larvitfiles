@@ -1,6 +1,6 @@
 {
   "name": "larvitfiles",
-  "version": "7.0.155",
+  "version": "7.0.156",
   "description": "Storage of files with an API and database to use in web environments",
   "main": "index.js",
   "scripts": {
@@ -24,9 +24,9 @@
   "homepage": "https://github.com/larvit/larvitfiles#readme",
   "dependencies": {
     "async": "3.2.6",
-    "larvitdb": "3.2.161",
+    "larvitdb": "3.2.163",
     "larvitdbmigration": "7.0.229",
-    "larvitutils": "5.1.218",
+    "larvitutils": "5.1.220",
     "mkdirp": "2.1.6",
     "uuid": "11.1.0"
   },
